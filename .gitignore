@@ -1,0 +1,18 @@
+# Python virtual environment
+.venv/
+venv/
+# Environment variables / secrets
+.env
+*.env
+# Byte-compiled Python files
+__pycache__/
+
+# VS Code settings
+.vscode/
+
+# macOS metadata 
+.DS_Store
+
+# personal output artifacts
+artifacts/
+*findings*.json
